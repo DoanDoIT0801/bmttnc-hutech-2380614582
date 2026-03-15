@@ -1,0 +1,15 @@
+#ạo hàm tim số nguyên tố
+def kt_nguyen_to(n):
+    if n <= 1:
+        return False
+    for i in range(2, int(n *0.5) + 1) :
+        if n % i == 0 : return False
+    return True 
+
+
+#kiểm tra số nguyên tố và in ra kết quả 
+number = int(input("Nhập vào số cần kiểm tra :"))
+if kt_nguyen_to(number):
+    print(number ,"Là số nguyên tố")
+else:
+    print(number,"Không là số nguyên tố")
